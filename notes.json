@@ -6,5 +6,9 @@
   {
     "title": "Monster",
     "body": "Don't Kill a Monster"
+  },
+  {
+    "title": "Postgres",
+    "body": "Postgress test"
   }
 ]
